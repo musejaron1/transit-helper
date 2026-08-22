@@ -1,0 +1,15 @@
+# Station Telemetry Dashboard
+A lightweight, zero-bloat C# Windows Forms operations dashboard designed for legacy transit terminals. Features a classic Windows Aero interface and built-in bilingual support (English/French).
+
+## System Requirements
+* **Fully Supported:** Windows XP / Whistler (Note: Weather service API is unsupported on Whistler; clock and logs function normally), Windows Server 2003, Windows Vista, Windows Server 2008, Windows 7, Windows 8/8.1, Windows 10 (Pro / LTSC).
+* **Legacy Warning:** Windows 98 SE2 is completely unsupported—do not get your hopes up!
+
+
+
+
+
+
+
+
+
